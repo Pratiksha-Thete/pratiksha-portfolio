@@ -47,14 +47,14 @@ function Hero() {
           </a>
 
           <a
-            href="/resume.pdf"
-            className="hero-secondary-btn"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <Download size={17} />
-            Download CV
-          </a>
+  href="/resume.pdf"
+  className="hero-secondary-btn"
+  target="_blank"
+  rel="noreferrer"
+>
+  <Download size={17} />
+  Download CV
+</a>
 
         </div>
 
